@@ -72,10 +72,6 @@
 
 关系链：`scripts/gap_legs.py`（OSM+SRTM30m 补测 4 段）连同 `assets/ebc-loop.kml`（KMZ 大环线）与 `assets/Everest_Base_Camp.gpx`（标准直上直下线）一起喂给 `scripts/day_tracks.py`，装配出 `day-tracks.json` 与 `day-track-stats.csv`；`day-tracks.json` 再喂给 `scripts/make_profile.py`（11 张剖面小图 + 全程剖面图 + `route-track-stats.csv`）与 `scripts/make_map.py`（徒步详图）；`day-track-stats.csv` 与 `itinerary.csv` 按 `day` 对齐拼成 Section 5 的合并表；`clothing-by-day.csv` 同样按 `day` 对齐 `itinerary.csv`，拼成 Section 1 的穿衣表；`cost-breakdown.csv`（明细与合计）→ 供 `quote-comparison.csv` 的 `ours_pp_usd` 取单值。
 
-## 当前状态
+## 报告现状
 
 报告为四层结构（摘要 7 行 + 核心 §1–§5 + 支持 §6–§9 + References 22 条），构建通过，层间锚点成对、无悬空角标，全量测试 306 passed。逐日里程与海拔剖面来自 KMZ 大环线实测轨迹，缺口 4 段由 OSM 步道 + SRTM30m 补测。push 到 main 后 GitHub Actions 自动重新构建并发布到 `https://hcazrej.github.io/ebc-trail/`（流程见 DEVFLOW.md「发布到 GitHub Pages」）。
-
-**待议事项一：是否请向导。** 法规上 Khumbu 地区允许不请（两个独立来源确认，其中一个更新于 2026-01-08）；报告按「请 1 名」计入费用，理由是旺季逐站订房需要人打电话、高反恶化时需要人协调直升机救援与保险对接，以及持证向导在保险上有两处用处：华泰畅意玩 2 号要求户外运动「经过专业人士培训和指导」，而多数意外险主险把「探险活动」列为除外高风险运动，随行持证向导的商业徒步团是反驳这条认定的依据。出发前一个月再核实一次豁免政策。
-
-**待议事项二：是否走 Majestic Trails 直升机版套餐（USD 1,400/人、不含徒步餐食，2026-08-05 报价，见 sources/16）。** 本行程与他的日程结构一致（9.25 加都休整、只在 Dingboche 安排一个适应日），报告结论是可以签：直升机升级差价 USD 385 与市场差价约 USD 390 一致；按拼机实报下沿 USD 404/程 算他比自组贵每人约 USD 266（Lukla 会合档），向导背夫从加都随行、机票我们出时两边打平（差 USD 13）；按 2026 年挂牌 USD 650–700/程 算自组反超、他更便宜，且 12 人次旺季座位的凑座与天气改签由他兜。全包餐 USD 410 比自付约 USD 162 贵约 154%，不买。签约前等四件书面确认（1,400 按 6 人成团、含不含机场税；拼机还是包机、拆架与天气取消的处理；10.6 当天傍晚前回加都；向导背夫日薪口径与其固定翼交通安排）再定。这个决定与待议事项一联动：走套餐则向导背夫由他配。
