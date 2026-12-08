@@ -1,6 +1,6 @@
 """citation 引擎：`[[NN]]` 标记解析、展开与 references 层渲染。
 
-契约见 .claude/plans/report-slim-citations.md 的 T1 work-unit spec。
+契约见 git show f47e410:.claude/plans/report-slim-citations.md 的 T1 work-unit spec。
 """
 import re
 from pathlib import Path

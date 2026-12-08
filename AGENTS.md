@@ -6,7 +6,7 @@
 
 | 文档 | 内容 |
 |---|---|
-| [PROJECT.md](PROJECT.md) | 报告目的与行程硬约束 · 三层结构与各章节讲什么、事实源 · data 目录九个文件的职责与相互关系 · 当前状态与待议事项 |
+| [PROJECT.md](PROJECT.md) | 报告目的与行程硬约束 · 三层结构与各章节讲什么、事实源 · data 目录九个文件的职责与相互关系 · 报告现状 |
 | [PATTERNS.md](PATTERNS.md) | include 指令契约 · token provider 契约 · 三层锚点契约 · 构建期闸门 · 新增一个问题/一个 token/一张 CSV 表的配方 · 文件粒度上限 · 数据引用规则 |
 | [TECHSTACK.md](TECHSTACK.md) | Python 与 uv 用法 · 三个依赖各自服务哪个脚本 · 目录结构 · OpenTopoMap 瓦片、Overpass、OpenTopoData 等外部服务 · GPX/KMZ 数据来源 |
 | [DEVFLOW.md](DEVFLOW.md) | 构建与图件重生成命令 · 测试 · 换轨迹来源的完整流程 · 交付前检查 · 并发 worktree 约定 |
